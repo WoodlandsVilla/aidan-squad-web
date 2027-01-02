@@ -1,0 +1,1 @@
+import{t}from"./squad-app-BWwIOrhs.js";import{_ as e}from"./index-RxaCYwvx.js";var n=e(),r=()=>n.jsx(t,{});export{r as component};

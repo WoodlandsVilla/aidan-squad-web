@@ -1,0 +1,25 @@
+{
+  "short_name": "Aidan’s Squad",
+  "name": "Aidan’s Squad Performance Log",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "hsl(153 17% 7%)",
+  "background_color": "hsl(153 17% 7%)"
+}

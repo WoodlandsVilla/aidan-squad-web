@@ -1,0 +1,1 @@
+import{t}from"./squad-app-CxzLSRe_.js";import{_ as e,r}from"./index-34sE_wwA.js";var n=e();function i(){let{section:e}=r.useParams();return n.jsx(t,{section:e})}export{i as component};
